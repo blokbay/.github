@@ -7,6 +7,16 @@
 - API and webhooks → https://blokbay.com/docs/api
 - Guides → https://blokbay.wordpress.com
 
+## Networks and coins
+- **BNB Smart Chain (BSC, BNB Chain)**: USDC, USDT
+- **Ethereum**: ETH, USDC, USDT
+- **Polygon**: USDC, USDT
+- **Base**: USDC
+- **Arbitrum**: USDC, USDT
+- **Bitcoin**: BTC
+
+Verified contracts (same address on every EVM network): store `0x3A55be98f545305dD2a54332925f966a20067735`, gateway `0xd4b637cC81D5B5115Cd0204A9ba6B60474F05e31`.
+
 ## Plugins (open source)
 | Platform | Repository |
 |---|---|
