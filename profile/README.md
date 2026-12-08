@@ -6,6 +6,8 @@
 - Gateway for your website: 1% per payment → https://blokbay.com/crypto-payment-gateway
 - API and webhooks → https://blokbay.com/docs/api
 - Guides → https://blokbay.wordpress.com
+- Installation guide for installers and agencies (14 platforms, 16 languages) → https://blokbay.com/installer-guide
+- How to accept crypto payments on any e-commerce platform → https://blokbay.com/accept-crypto-payments
 
 ## Networks and coins
 - **BNB Smart Chain (BSC, BNB Chain)**: USDC, USDT
